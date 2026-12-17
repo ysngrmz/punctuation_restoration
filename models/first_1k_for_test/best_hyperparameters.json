@@ -1,0 +1,100 @@
+{
+    "dbmdz/bert-base-turkish-cased": {
+        "lr": 1.425232399213352e-05,
+        "batch": 16,
+        "epochs": 6,
+        "weight_decay": 0.011490201548618073,
+        "warmup_ratio": 0.17064545742546483
+    },
+    "bert-base-multilingual-cased": {
+        "lr": 2.262940661068138e-05,
+        "batch": 16,
+        "epochs": 4,
+        "weight_decay": 0.03999150050470236,
+        "warmup_ratio": 0.021526727359156728
+    },
+    "xlm-roberta-base": {
+        "lr": 3.9135576978396346e-05,
+        "batch": 32,
+        "epochs": 6,
+        "weight_decay": 0.09560437795225046,
+        "warmup_ratio": 0.1347978308788729
+    },
+    "distilbert-base-multilingual-cased": {
+        "lr": 2.252810617497754e-05,
+        "batch": 16,
+        "epochs": 6,
+        "weight_decay": 0.014202138833352385,
+        "warmup_ratio": 0.02402919485221804
+    },
+    "google/electra-base-discriminator": {
+        "lr": 1.7430326244214248e-05,
+        "batch": 32,
+        "epochs": 2,
+        "weight_decay": 0.01696332744204333,
+        "warmup_ratio": 0.04376277426051509
+    },
+    "microsoft/deberta-v3-base": {
+        "lr": 2.0921836402009066e-05,
+        "batch": 32,
+        "epochs": 3,
+        "weight_decay": 0.0076641280409970765,
+        "warmup_ratio": 0.1616742126142381
+    },
+    "albert-base-v2": {
+        "lr": 3.715089353742759e-05,
+        "batch": 16,
+        "epochs": 6,
+        "weight_decay": 0.09447015931145329,
+        "warmup_ratio": 0.14931535245079927
+    },
+    "bert-base-uncased": {
+        "lr": 1.3266015922811445e-05,
+        "batch": 16,
+        "epochs": 5,
+        "weight_decay": 0.09695748048960914,
+        "warmup_ratio": 0.09997428770574164
+    },
+    "SPT_TR": {
+        "lr": 1.0594246891653095e-05,
+        "batch": 16,
+        "epochs": 5,
+        "weight_decay": 0.06063073904051609,
+        "warmup_ratio": 0.059353454087008206
+    },
+    "BERT_BiLSTM": {
+        "lr": 2.404193455006907e-05,
+        "batch": 16,
+        "epochs": 5,
+        "weight_decay": 0.01153670353133246,
+        "warmup_ratio": 0.17817148924144632
+    },
+    "BERT_CNN": {
+        "lr": 4.458427819176712e-05,
+        "batch": 32,
+        "epochs": 3,
+        "weight_decay": 0.0981331985828521,
+        "warmup_ratio": 0.10071664110500607
+    },
+    "BERT_Transformer": {
+        "lr": 4.9665827509009374e-05,
+        "batch": 16,
+        "epochs": 6,
+        "weight_decay": 0.02433786924288428,
+        "warmup_ratio": 0.0053664731255503645
+    },
+    "BERT_CNN_LSTM": {
+        "lr": 4.1659215506405726e-05,
+        "batch": 16,
+        "epochs": 2,
+        "weight_decay": 0.08726317072859482,
+        "warmup_ratio": 0.13804332292918653
+    },
+    "BERT_FNET": {
+        "lr": 2.1167187314444865e-05,
+        "batch": 16,
+        "epochs": 6,
+        "weight_decay": 0.0715672696987739,
+        "warmup_ratio": 0.18010084755438457
+    }
+}

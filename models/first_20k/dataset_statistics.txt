@@ -1,0 +1,16 @@
+DATASET STATISTICS
+-------------------------
+Total Samples: 20000
+Total Words: 3455296
+Total Punctuation Marks: 374838
+
+DATASET SPLITS & LABEL DISTRIBUTION
+-------------------------
+Train Set Samples: 13999
+Train Labels -> O: 1054626 | COMMA: 63977 | PERIOD: 59578 | QUESTION: 78
+
+Validation Set Samples: 2000
+Validation Labels -> O: 150638 | COMMA: 9199 | PERIOD: 8462 | QUESTION: 8
+
+Test Set Samples: 4001
+Test Labels -> O: 300365 | COMMA: 18315 | PERIOD: 16878 | QUESTION: 27
